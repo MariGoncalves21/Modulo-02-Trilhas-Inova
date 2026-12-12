@@ -1,67 +1,67 @@
-🎮 GamerTeam Manager
 
-<p align="center">
-  **Gerencie jogadores, pontuações e sua equipe!**
-</p><p align="center">
-  <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-8A2BE2?style=for-the-badge">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-ES6-yellow?style=for-the-badge&logo=javascript">
-  <img src="https://img.shields.io/badge/NODE.JS-24.x-green?style=for-the-badge&logo=node.js">
-</p>---
+# 🎮 GamerTeam Manager
 
-🕹️ Sobre
+**Gerencie jogadores, atualize pontuações e monte sua equipe!**
 
-Sistema de gerenciamento de equipes gamer desenvolvido em JavaScript e Node.js, como projeto do Trilhas Inova Maranhão.
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js)
 
-✨ Funcionalidades
+---
 
-- 🆕 Cadastro de jogadores
-- 🗑️ Remoção de jogadores
-- 👥 Listagem da equipe
-- 📊 Cálculo da média de pontuação
-- 🏆 Atualização de pontuação
-- 🔎 Busca linear de jogadores
+## 🕹️ Sobre o projeto
 
-⚙️ Tecnologias
+Projeto desenvolvido em JavaScript e Node.js para gerenciamento de equipes gamer.
+
+## ✨ Funcionalidades
+
+- 🎮 Cadastrar jogadores
+- 🗑️ Remover jogadores
+- 👥 Listar equipe
+- 📊 Calcular média de pontos
+- 🏆 Atualizar pontuação
+- 🔎 Buscar jogador por nome
+
+## 🛠️ Tecnologias
 
 - JavaScript
 - Node.js
 - Prompt Sync
 
-🚀 Como executar
+## 🚀 Instalação
 
-git clone URL_DO_SEU_REPOSITORIO
-cd Modulo-02-Trilhas-Inova
+```bash
 npm install
+```
+
+## ▶️ Executar
+
+```bash
 node sistema-gamers.js
+```
 
-🎯 Menu do sistema
+## 🎯 Menu
 
-================================
-       SISTEMA DE GAMERS
-================================
-  [1] Cadastrar jogador
-  [2] Deletar jogador
-  [3] Mostrar equipe
-  [4] Calcular média
-  [5] Atualizar pontuação
-  [6] Buscar jogador
-  [7] Sair
-================================
+| Opção | Ação |
+|:---:|---|
+| 1 | Cadastrar |
+| 2 | Deletar |
+| 3 | Mostrar equipe |
+| 4 | Calcular média |
+| 5 | Atualizar pontuação |
+| 6 | Buscar jogador |
+| 7 | Sair |
 
-📁 Estrutura
+## 📁 Arquivos
 
-Modulo-02-Trilhas-Inova/
-├── sistema-gamers.js
-├── package.json
-├── package-lock.json
-└── README.md
+- `sistema-gamers.js`
+- `package.json`
+- `package-lock.json`
+- `README.md`
 
 ---
 
-<p align="center">
-  🏆 **GAMERTEAM MANAGER**
-  <br>
-  *Monte sua equipe. Some pontos. Alcance o topo!*
-  <br><br>
-  Desenvolvido durante o **Trilhas Inova Maranhão**.
-</p>
+**🏆 GamerTeam Manager**
+
+*Monte sua equipe. Some pontos. Alcance o topo!*
+
+Desenvolvido durante o Trilhas Inova Maranhão.
